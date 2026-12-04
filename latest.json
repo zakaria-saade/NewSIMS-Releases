@@ -1,0 +1,13 @@
+{
+  "manifest": {
+    "schema": 1,
+    "product": "NewSIMS-PM-Shift",
+    "channel": "pilot",
+    "from_version": "1.6.2",
+    "version": "1.6.3",
+    "url": "https://github.com/zakaria-saade/NewSIMS-Releases/releases/download/v1.6.3/NewSIMS-Update-v1.6.3.zip",
+    "sha256": "9ade3b6d410573577bc59e032d201c8966bc47d1098418009d07554ddea2f08f",
+    "notes": "Developer pilot: signed version-only update. No application engines or school data published."
+  },
+  "signature": "R6DWSrm3ZIrHvebEF+WTVQNR7WCRbhJasfznwn2kEZNWLxK/fyF/NnVRwNUqukcPUZb+rzivynT/keH5dId1AA=="
+}
